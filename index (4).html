@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thivyaa Mohan — Finance & ML Researcher</title>
+<meta name="description" content="Thivyaa Mohan — Manager, Decision Sciences at HSBC. NIT Trichy alumna. Admitted to Cambridge MPhil ML, Imperial MSc, UCL MSc. Targeting PhD in Finance 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@300;400;500&family=DM+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --ink: #0f0e0c;
+  --paper: #f7f4ef;
+  --cream: #ede9e1;
+  --accent: #1a3a2a;
+  --gold: #b8912a;
+  --muted: #6b6560;
+  --border: #d4cfc7;
+  --serif: 'Playfair Display', Georgia, serif;
+  --sans: 'DM Sans', system-ui, sans-serif;
+  --mono: 'DM Mono', monospace;
+}
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-weight: 300; line-height: 1.7; overflow-x: hidden; }
+
+/* NAV */
+nav { position: fixed; top: 0; left: 0; right: 0; z-index: 100; display: flex; align-items: center; justify-content: space-between; padding: 1.1rem 3rem; background: rgba(247,244,239,0.93); backdrop-filter: blur(12px); border-bottom: 0.5px solid var(--border); }
+.nav-logo { font-family: var(--serif); font-size: 1.05rem; color: var(--ink); text-decoration: none; }
+.nav-links { display: flex; gap: 1.75rem; list-style: none; }
+.nav-links a { font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+.nav-links a:hover { color: var(--ink); }
+
+/* HERO */
+#hero { min-height: 100vh; display: grid; grid-template-columns: 1.1fr 0.9fr; padding-top: 80px; border-bottom: 0.5px solid var(--border); }
+.hero-left { display: flex; flex-direction: column; justify-content: center; padding: 5rem 4rem 5rem 5rem; border-right: 0.5px solid var(--border); }
+.hero-tag { font-family: var(--mono); font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); margin-bottom: 1.5rem; }
+.hero-name { font-family: var(--serif); font-size: clamp(3rem, 5vw, 5.5rem); line-height: 1.05; font-weight: 400; margin-bottom: 1.5rem; }
+.hero-name em { font-style: italic; color: var(--accent); }
+.hero-desc { font-size: 1rem; color: var(--muted); max-width: 430px; margin-bottom: 2.5rem; line-height: 1.85; }
+.hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
+.btn-primary { display: inline-flex; align-items: center; gap: 0.5rem; background: var(--accent); color: #fff; padding: 0.72rem 1.6rem; font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: background 0.2s, transform 0.15s; }
+.btn-primary:hover { background: #0f2419; transform: translateY(-1px); }
+.btn-secondary { display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid var(--border); color: var(--ink); padding: 0.72rem 1.6rem; font-family: var(--sans); font-size: 0.8rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; transition: border-color 0.2s, transform 0.15s; }
+.btn-secondary:hover { border-color: var(--ink); transform: translateY(-1px); }
+.hero-right { display: flex; flex-direction: column; justify-content: center; padding: 5rem 3.5rem; background: var(--cream); gap: 2rem; }
+.hero-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.stat-box { background: var(--cream); padding: 1.4rem; }
+.stat-num { font-family: var(--serif); font-size: 2rem; font-weight: 600; color: var(--accent); line-height: 1; }
+.stat-label { font-size: 0.72rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-top: 0.35rem; }
+.hero-quote { border-left: 2px solid var(--gold); padding-left: 1.25rem; font-family: var(--serif); font-style: italic; font-size: 0.95rem; color: var(--muted); line-height: 1.75; }
+.hero-badges { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+.hbadge { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; border: 1px solid var(--border); color: var(--muted); padding: 0.25rem 0.65rem; background: var(--paper); }
+
+/* SECTIONS */
+section { padding: 5.5rem 5rem; border-bottom: 0.5px solid var(--border); }
+.section-label { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+.section-title { font-family: var(--serif); font-size: clamp(1.9rem, 3.2vw, 2.8rem); font-weight: 400; line-height: 1.15; margin-bottom: 0.9rem; }
+.section-sub { font-size: 0.95rem; color: var(--muted); max-width: 560px; line-height: 1.85; margin-bottom: 3rem; }
+
+/* RECOGNITION */
+#recognition { background: var(--accent); color: var(--paper); }
+#recognition .section-label { color: var(--gold); }
+#recognition .section-title { color: var(--paper); }
+#recognition .section-sub { color: rgba(247,244,239,0.6); max-width: 620px; }
+.offers-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: rgba(247,244,239,0.12); border: 1px solid rgba(247,244,239,0.12); margin-bottom: 2.5rem; }
+.offer-card { background: var(--accent); padding: 2rem 1.75rem; transition: background 0.2s; }
+.offer-card:hover { background: #0f2419; }
+.offer-uni { font-family: var(--serif); font-size: 1.25rem; color: var(--paper); margin-bottom: 0.3rem; line-height: 1.3; }
+.offer-prog { font-family: var(--mono); font-size: 0.72rem; letter-spacing: 0.06em; color: rgba(247,244,239,0.45); margin-bottom: 0.3rem; }
+.offer-date { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.06em; color: rgba(247,244,239,0.35); margin-bottom: 1.2rem; }
+.offer-badge { display: inline-block; border: 1px solid var(--gold); color: var(--gold); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; padding: 0.28rem 0.7rem; margin-bottom: 0.75rem; }
+.offer-detail { font-size: 0.78rem; color: rgba(247,244,239,0.45); line-height: 1.65; margin-top: 0.5rem; }
+.recognition-footer { border-top: 1px solid rgba(247,244,239,0.12); padding-top: 2rem; font-size: 0.88rem; color: rgba(247,244,239,0.55); max-width: 600px; line-height: 1.85; }
+.recognition-footer strong { color: var(--paper); font-weight: 500; }
+
+/* RESEARCH INTERESTS */
+.research-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin-bottom: 0; }
+.research-card { border: 1px solid var(--border); padding: 2rem 1.6rem; transition: border-color 0.2s, transform 0.2s; position: relative; }
+.research-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+.research-card::before { content: attr(data-num); font-family: var(--serif); font-size: 2.8rem; font-weight: 600; color: var(--cream); position: absolute; top: 0.8rem; right: 1rem; line-height: 1; }
+.research-title { font-family: var(--serif); font-size: 1.05rem; margin-bottom: 0.65rem; }
+.research-desc { font-size: 0.83rem; color: var(--muted); line-height: 1.78; }
+.research-tags { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-top: 1.1rem; }
+.tag { font-family: var(--mono); font-size: 0.6rem; letter-spacing: 0.08em; background: var(--cream); color: var(--muted); padding: 0.18rem 0.55rem; text-transform: uppercase; }
+
+/* PROPOSAL */
+#proposal { background: var(--cream); }
+.proposal-wrap { display: grid; grid-template-columns: 1fr 2fr; gap: 4rem; }
+.proposal-left p { font-size: 0.88rem; color: var(--muted); line-height: 1.85; margin-top: 0.75rem; }
+.proposal-questions { display: flex; flex-direction: column; gap: 1.75rem; }
+.pq { border-left: 2px solid var(--gold); padding-left: 1.5rem; }
+.pq-num { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.45rem; }
+.pq-q { font-family: var(--serif); font-size: 1.02rem; color: var(--ink); margin-bottom: 0.5rem; line-height: 1.5; }
+.pq-why { font-size: 0.82rem; color: var(--muted); line-height: 1.78; }
+
+/* EXPERIENCE */
+.exp-item { display: grid; grid-template-columns: 210px 1fr; gap: 3rem; padding: 2.5rem 0; border-bottom: 0.5px solid var(--border); }
+.exp-item:last-child { border-bottom: none; }
+.exp-period { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.4rem; }
+.exp-org { font-family: var(--serif); font-size: 0.95rem; font-weight: 600; color: var(--accent); }
+.exp-title { font-family: var(--serif); font-size: 1.2rem; font-weight: 400; margin-bottom: 0.65rem; }
+.exp-desc { font-size: 0.85rem; color: var(--muted); line-height: 1.82; margin-bottom: 1rem; }
+.exp-highlights { display: flex; flex-direction: column; gap: 0.45rem; }
+.exp-highlight { display: flex; align-items: flex-start; gap: 0.55rem; font-size: 0.84rem; color: var(--ink); line-height: 1.65; }
+.exp-highlight::before { content: '→'; color: var(--gold); flex-shrink: 0; margin-top: 0.05rem; }
+.exp-sub { margin-top: 1.5rem; }
+.exp-sub-title { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 0.6rem; padding-bottom: 0.35rem; border-bottom: 0.5px solid var(--border); }
+
+/* PUBLICATION */
+.pub-card { border: 1px solid var(--border); padding: 2rem; display: grid; grid-template-columns: auto 1fr; gap: 2rem; align-items: start; transition: border-color 0.2s; }
+.pub-card:hover { border-color: var(--accent); }
+.pub-badge-wrap { display: flex; flex-direction: column; gap: 0.4rem; align-items: center; }
+.pub-q1 { background: var(--accent); color: var(--paper); font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.1em; text-transform: uppercase; padding: 0.4rem 0.7rem; text-align: center; }
+.pub-if { font-family: var(--mono); font-size: 0.62rem; color: var(--muted); text-align: center; letter-spacing: 0.05em; }
+.pub-journal { font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.6rem; }
+.pub-title { font-family: var(--serif); font-size: 1rem; font-weight: 400; line-height: 1.5; margin-bottom: 0.5rem; }
+.pub-abstract { font-size: 0.82rem; color: var(--muted); line-height: 1.78; }
+.pub-link { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.75rem; font-family: var(--mono); font-size: 0.68rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent); text-decoration: none; border-bottom: 1px solid var(--accent); padding-bottom: 1px; }
+
+/* RESEARCH PROJECTS */
+.projects-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.project-card { background: var(--paper); padding: 2.25rem 2rem; transition: background 0.2s; }
+.project-card:hover { background: var(--cream); }
+.project-inst { font-family: var(--mono); font-size: 0.62rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.65rem; }
+.project-title { font-family: var(--serif); font-size: 1.05rem; font-weight: 400; margin-bottom: 0.65rem; }
+.project-desc { font-size: 0.82rem; color: var(--muted); line-height: 1.78; margin-bottom: 1rem; }
+.project-impact { display: inline-flex; align-items: center; gap: 0.4rem; font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.08em; color: var(--accent); border: 1px solid var(--accent); padding: 0.22rem 0.7rem; }
+
+/* EDUCATION */
+.edu-item { display: grid; grid-template-columns: 1fr auto; gap: 2rem; padding: 1.75rem 0; border-bottom: 0.5px solid var(--border); align-items: center; }
+.edu-item:last-child { border-bottom: none; }
+.edu-inst { font-family: var(--serif); font-size: 1.1rem; font-weight: 400; margin-bottom: 0.25rem; }
+.edu-deg { font-size: 0.8rem; color: var(--muted); }
+.edu-score { font-family: var(--serif); font-size: 1.6rem; font-weight: 600; color: var(--accent); text-align: right; }
+.edu-period { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.1em; color: var(--muted); text-align: right; margin-top: 0.2rem; }
+
+/* SKILLS */
+.skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; background: var(--border); border: 1px solid var(--border); }
+.skill-group { background: var(--paper); padding: 1.5rem; }
+.skill-group-title { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.85rem; }
+.skill-list { display: flex; flex-direction: column; gap: 0.35rem; }
+.skill-item { font-size: 0.82rem; color: var(--muted); }
+
+/* AWARDS */
+.awards-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.85rem; }
+.award-item { display: flex; align-items: flex-start; gap: 0.9rem; padding: 1.1rem; border: 1px solid var(--border); transition: border-color 0.2s; }
+.award-item:hover { border-color: var(--accent); }
+.award-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--gold); flex-shrink: 0; margin-top: 0.45rem; }
+.award-name { font-size: 0.88rem; font-weight: 500; margin-bottom: 0.18rem; }
+.award-org { font-size: 0.72rem; color: var(--muted); font-family: var(--mono); letter-spacing: 0.04em; }
+
+/* CONTACT */
+#contact { background: var(--ink); color: var(--paper); text-align: center; padding: 5.5rem 3rem; }
+#contact .section-label { color: var(--gold); }
+#contact .section-title { color: var(--paper); margin-bottom: 0.85rem; }
+#contact .section-sub { color: rgba(247,244,239,0.55); margin: 0 auto 2.5rem; max-width: 500px; }
+.contact-links { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+.contact-link { display: inline-flex; align-items: center; gap: 0.5rem; border: 1px solid rgba(247,244,239,0.18); color: var(--paper); padding: 0.7rem 1.4rem; font-size: 0.78rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; font-family: var(--sans); transition: border-color 0.2s, background 0.2s; }
+.contact-link:hover { border-color: var(--gold); background: rgba(184,145,42,0.08); }
+
+/* FOOTER */
+footer { background: var(--ink); border-top: 0.5px solid rgba(247,244,239,0.08); padding: 1.4rem 5rem; display: flex; align-items: center; justify-content: space-between; }
+.footer-copy { font-family: var(--mono); font-size: 0.65rem; letter-spacing: 0.1em; color: rgba(247,244,239,0.25); }
+
+/* ANIMATIONS */
+.fade-up { opacity: 0; transform: translateY(22px); transition: opacity 0.65s ease, transform 0.65s ease; }
+.fade-up.visible { opacity: 1; transform: translateY(0); }
+
+/* RESPONSIVE */
+@media (max-width: 960px) {
+  nav { padding: 1rem 1.5rem; }
+  .nav-links { gap: 1rem; }
+  .nav-links a { font-size: 0.68rem; }
+  #hero { grid-template-columns: 1fr; }
+  .hero-left { padding: 6rem 2rem 3rem; border-right: none; border-bottom: 0.5px solid var(--border); }
+  .hero-right { padding: 2.5rem 2rem; }
+  section { padding: 4rem 2rem; }
+  .offers-grid, .research-grid, .skills-grid { grid-template-columns: 1fr; }
+  .proposal-wrap { grid-template-columns: 1fr; gap: 2rem; }
+  .exp-item { grid-template-columns: 1fr; gap: 0.5rem; }
+  .projects-grid { grid-template-columns: 1fr; }
+  .edu-item { grid-template-columns: 1fr; }
+  .edu-score, .edu-period { text-align: left; }
+  .awards-grid { grid-template-columns: 1fr; }
+  footer { padding: 1.5rem 2rem; flex-direction: column; gap: 0.4rem; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#" class="nav-logo">Thivyaa Mohan</a>
+  <ul class="nav-links">
+    <li><a href="#interests">Research</a></li>
+    <li><a href="#proposal">Proposal</a></li>
+    <li><a href="#publications">Publications</a></li>
+    <li><a href="#recognition">Admissions</a></li>
+    <li><a href="#experience">Experience</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section id="hero" style="padding:0; border-bottom: 0.5px solid var(--border);">
+  <div class="hero-left">
+    <p class="hero-tag">PhD Candidate · 2027 Intake · Finance & ML Research</p>
+    <h1 class="hero-name">Thivyaa<br><em>Mohan</em></h1>
+    <p class="hero-desc">
+      Manager, Decision Sciences at HSBC — building credit risk models across APAC & MENA.
+      Admitted to Cambridge, Imperial, and UCL. Targeting a fully-funded PhD at the
+      intersection of empirical asset pricing, credit markets, and machine learning.
+    </p>
+    <div class="hero-actions">
+      <a href="mailto:mohanthivyaa@gmail.com" class="btn-primary">Get in touch →</a>
+      <a href="#interests" class="btn-secondary">Research interests</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-num">8.66</div>
+        <div class="stat-label">CGPA — NIT Trichy</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">5.3</div>
+        <div class="stat-label">Journal impact factor</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">3</div>
+        <div class="stat-label">Admitted: Cam · Imperial · UCL</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-num">Q1</div>
+        <div class="stat-label">SCI publication · 76K+ tweets</div>
+      </div>
+    </div>
+    <p class="hero-quote">
+      "I want to study how behavioural demand and structural market frictions
+      produce persistent anomalies in credit pricing — and whether machine learning,
+      properly constrained by economic theory, can separate signal from noise."
+    </p>
+    <div class="hero-badges">
+      <span class="hbadge">WOE/IV · Scorecard models</span>
+      <span class="hbadge">XGBoost · Gradient boosting</span>
+      <span class="hbadge">APAC · MENA credit strategy</span>
+      <span class="hbadge">CFA Level I (2025)</span>
+    </div>
+  </div>
+</section>
+
+<!-- WHY PHD -->
+<section id="why">
+  <p class="section-label fade-up">Why a PhD</p>
+  <h2 class="section-title fade-up">From industry questions<br>to research questions.</h2>
+  <div class="proposal-wrap fade-up">
+    <div class="proposal-left">
+      <p>At HSBC I spend every day asking why models fail. Why does a well-calibrated scorecard drift when macro conditions shift? Why does surrogate income logic work in Sri Lanka but not Australia? Why do stress-test assumptions that look conservative on paper produce unexpected losses in practice?</p>
+      <p style="margin-top:1rem">These are not engineering problems. They are finance research problems — about information, incentives, and market frictions. Industry gave me the intuition. A PhD is how I formalise it.</p>
+      <p style="margin-top:1rem">I want to sit at the frontier — where empirical asset pricing meets machine learning — and produce work that matters to both academics and practitioners. That requires five years of focused research. That is why I am applying.</p>
+    </div>
+    <div>
+      <div class="proposal-questions">
+        <div class="pq">
+          <div class="pq-num">Supervisor fit</div>
+          <div class="pq-q">Interested in researchers working on:</div>
+          <div class="pq-why">
+            Empirical Asset Pricing · Behavioural Finance · Credit Risk & Default Modelling · 
+            Household Finance · Asset Pricing with Machine Learning · Financial Econometrics · 
+            Intermediary Asset Pricing · Cross-Sectional Return Predictability · 
+            Credit Spread Anomalies · Factor Models & the Factor Zoo
+          </div>
+        </div>
+        <div class="pq">
+          <div class="pq-num">Target intake</div>
+          <div class="pq-q">2027 — fully-funded positions only</div>
+          <div class="pq-why">
+            I am currently at HSBC and preparing for CFA Level I (2025). I have 18 months to develop a focused proposal, identify the right supervisors, and produce a strong application. I welcome early conversations.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- RESEARCH INTERESTS -->
+<section id="interests" style="background: var(--cream);">
+  <p class="section-label fade-up">Research Focus</p>
+  <h2 class="section-title fade-up">Three questions I want<br>to spend five years on.</h2>
+  <p class="section-sub fade-up">My research sits where empirical finance meets machine learning — asking why markets misprice risk, and whether better methods can explain it.</p>
+
+  <div class="research-grid fade-up">
+    <div class="research-card" data-num="01">
+      <h3 class="research-title">Behavioural Demand & Credit Spread Anomalies</h3>
+      <p class="research-desc">Using TRACE bond transaction data and CDS markets (2005–2025), I want to test whether attention-driven demand shocks — proxied by institutional investor flows and media coverage — predict future excess corporate bond returns after controlling for standard risk factors. Do behavioural frictions in credit markets produce anomalies analogous to those documented in equity markets by Ruenzi, Frazzini, and Chabi-Yo?</p>
+      <div class="research-tags">
+        <span class="tag">TRACE data</span><span class="tag">CDS markets</span><span class="tag">Investor attention</span><span class="tag">Credit anomalies</span>
+      </div>
+    </div>
+    <div class="research-card" data-num="02">
+      <h3 class="research-title">Intermediary Leverage & Scorecard Drift</h3>
+      <p class="research-desc">Drawing on HSBC's internal model performance data and public bank-level balance sheet data, I want to formalise the relationship between intermediary leverage cycles (Adrian & Shin 2014) and retail credit scorecard drift across APAC/MENA markets. Can a macro-leverage factor predict when institution-level credit models will underperform — and by how much?</p>
+      <div class="research-tags">
+        <span class="tag">Bank balance sheet data</span><span class="tag">Adrian-Shin factor</span><span class="tag">Model drift</span><span class="tag">APAC/MENA</span>
+      </div>
+    </div>
+    <div class="research-card" data-num="03">
+      <h3 class="research-title">Theory-Constrained ML for Return Prediction</h3>
+      <p class="research-desc">Gu, Kelly & Xiu (2020) demonstrate ML improves cross-sectional return prediction but impose no economic structure. I want to test whether imposing no-arbitrage or stochastic discount factor constraints during model training — rather than post-hoc — produces out-of-sample Sharpe ratios that dominate unconstrained neural networks, especially in tail regimes.</p>
+      <div class="research-tags">
+        <span class="tag">Gu/Kelly/Xiu</span><span class="tag">SDF constraints</span><span class="tag">Out-of-sample SR</span><span class="tag">Neural nets</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROPOSAL -->
+<section id="proposal">
+  <p class="section-label fade-up">Doctoral Research Direction</p>
+  <h2 class="section-title fade-up">Research Proposal</h2>
+
+  <div class="proposal-wrap fade-up">
+    <div class="proposal-left">
+      <p><em style="font-family:var(--serif); font-size:1rem">The core thesis:</em></p>
+      <p style="margin-top:0.5rem">Behavioural and structural frictions in credit markets produce anomalies that classical linear models cannot capture — but that ML methods, properly constrained by economic theory, can identify and explain.</p>
+      <p style="margin-top:1rem">My four years of institutional-scale credit model deployment at HSBC across APAC and MENA give me a practitioner's intuition for where theory meets reality. I am targeting 2027 intake and welcome early supervisor conversations.</p>
+    </div>
+    <div>
+      <div class="proposal-questions">
+        <div class="pq">
+          <div class="pq-num">Question 01</div>
+          <div class="pq-q">Using TRACE bond data and CDS markets (2005–2025), do attention-driven demand shocks predict future excess corporate bond returns after standard risk adjustment?</div>
+          <div class="pq-why">Credit spread anomalies — excess rating sensitivity, CDS momentum, attention-driven reversals — are documented but poorly explained. I want to build better-specified factor models using investor flow data, media coverage proxies, and ML feature selection that hold out-of-sample across rate regimes.</div>
+        </div>
+        <div class="pq">
+          <div class="pq-num">Question 02</div>
+          <div class="pq-q">Can Adrian-Shin intermediary leverage factors predict retail credit scorecard underperformance across APAC/MENA economic regimes — and by how much?</div>
+          <div class="pq-why">Drawn directly from HSBC: scorecard drift clusters when macro-stress indicators spike. I want to formalise this using bank-level balance sheet data and intermediary asset pricing frameworks — producing a tractable, early-warning model for institutional credit risk management.</div>
+        </div>
+        <div class="pq">
+          <div class="pq-num">Question 03</div>
+          <div class="pq-q">Do stochastic discount factor constraints imposed during ML training improve out-of-sample Sharpe ratios and tail robustness relative to unconstrained neural networks?</div>
+          <div class="pq-why">Gu, Kelly & Xiu (2020) show ML improves return prediction but impose no economic structure. Imposing SDF or no-arbitrage constraints during training — not post-hoc — may produce models that generalise better and resist the factor zoo overfitting problem. My production experience validating 500+ variable models gives me a practitioner's intuition for this.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PUBLICATIONS -->
+<section id="publications" style="background: var(--cream);">
+  <p class="section-label fade-up">Publications</p>
+  <h2 class="section-title fade-up">Peer-reviewed research</h2>
+  <p class="section-sub fade-up">Published in a Q1 SCI journal with impact factor 5.3 — demonstrating the ability to conduct, write, and publish original empirical research at an international standard.</p>
+
+  <div class="pub-card fade-up">
+    <div class="pub-badge-wrap">
+      <div class="pub-q1">Q1 SCI</div>
+      <div class="pub-if">IF 5.3</div>
+    </div>
+    <div>
+      <div class="pub-journal">Vaccines — MDPI</div>
+      <h3 class="pub-title">Twitter-Based Sentiment Analysis and Topic Modeling of Social Media Posts Using Natural Language Processing, to Understand People's Perspectives Regarding COVID-19 Booster Vaccine Shots in India</h3>
+      <p class="pub-abstract">Analysed 76,000+ Indian public tweets on COVID-19 booster vaccines using NLP-based sentiment analysis (VADER, BERT) and LDA topic modelling. Built text preprocessing pipelines in Python (NLTK/spaCy) — lemmatisation, stop-word removal, feature extraction. Demonstrates proficiency in large-scale empirical data analysis, statistical modelling, and research writing.</p>
+      <a href="https://www.mdpi.com/2076-393X" target="_blank" class="pub-link">Read publication →</a>
+    </div>
+  </div>
+</section>
+
+<!-- WORKING PAPERS / CURRENT IDEAS -->
+<section id="working">
+  <p class="section-label fade-up">Current Research Ideas</p>
+  <h2 class="section-title fade-up">Working papers &<br>ongoing thinking.</h2>
+  <p class="section-sub fade-up">These are live ideas I am developing ahead of 2027 applications — not yet written up, but actively being shaped by my work at HSBC and reading in empirical finance.</p>
+
+  <div class="projects-grid fade-up">
+    <div class="project-card">
+      <div class="project-inst">Idea in development</div>
+      <h3 class="project-title">Credit Spread Anomalies & Investor Attention</h3>
+      <p class="project-desc">Do corporate bond investors exhibit the same attention-driven trading patterns documented in equity markets? Preliminary reading of Barber & Odean (2008) and Ruenzi & Weigert (2018) suggests the mechanism should generalise to credit markets — but the empirical test has not been done at scale with TRACE data.</p>
+      <span class="project-impact">Data: TRACE · WRDS · CRSP</span>
+    </div>
+    <div class="project-card">
+      <div class="project-inst">Idea in development</div>
+      <h3 class="project-title">Scorecard Drift & Leverage Cycles</h3>
+      <p class="project-desc">Four years of HSBC model monitoring have shown that scorecard Gini coefficients deteriorate systematically during macro-stress periods. I am developing a framework connecting Adrian-Shin leverage factors to retail credit model performance — a bridge between intermediary asset pricing and practical credit risk management.</p>
+      <span class="project-impact">Data: Bank-level BIS data · HSBC internal model logs</span>
+    </div>
+    <div class="project-card">
+      <div class="project-inst">Idea in development</div>
+      <h3 class="project-title">Theory-Constrained ML for Bond Returns</h3>
+      <p class="project-desc">Extending Gu, Kelly & Xiu (2020) to corporate bond markets with SDF constraints. The hypothesis is that no-arbitrage constraints imposed during training reduce overfitting to the factor zoo and improve out-of-sample Sharpe ratios — especially in tail regimes where unconstrained models fail most visibly.</p>
+      <span class="project-impact">Data: TRACE · Option-implied factors · Compustat</span>
+    </div>
+    <div class="project-card">
+      <div class="project-inst">Bibliometric analysis · Published foundation</div>
+      <h3 class="project-title">NLP Methods in Financial Text Analysis</h3>
+      <p class="project-desc">Building on the published work in Vaccines (IF 5.3), I am exploring how LDA topic modelling and transformer-based sentiment analysis can be adapted to financial disclosures — earnings call transcripts, MD&A sections — as alternative signals for credit risk and return prediction.</p>
+      <span class="project-impact">Foundation: 76,000+ tweets · VADER · spaCy</span>
+    </div>
+  </div>
+</section>
+
+<!-- RECOGNITION -->
+<section id="recognition">
+  <p class="section-label fade-up">Admissions Record</p>
+  <h2 class="section-title fade-up">Admitted to three of the world's<br>most selective programmes.</h2>
+  <p class="section-sub fade-up">
+    Each offer was declined solely due to the absence of full funding. A fully-funded doctoral
+    position resolves this entirely — which is why I am exclusively targeting funded PhD programmes.
+  </p>
+
+  <div class="offers-grid fade-up">
+    <div class="offer-card">
+      <div class="offer-uni">University of Cambridge</div>
+      <div class="offer-prog">MPhil in Machine Learning & Machine Intelligence</div>
+      <div class="offer-date">February 2025 · Michaelmas Term 2025</div>
+      <span class="offer-badge">Conditional Offer</span>
+      <p class="offer-detail">Postgraduate Admissions Office, Academic Division. One of the most selective ML programmes globally.</p>
+    </div>
+    <div class="offer-card">
+      <div class="offer-uni">Imperial College London</div>
+      <div class="offer-prog">MSc Management · Imperial Business School</div>
+      <div class="offer-date">2025 · CID No. 06033727</div>
+      <span class="offer-badge">Conditional Offer</span>
+      <p class="offer-detail">"Only high calibre candidates are offered a place on the programme." — Imperial Business School.</p>
+    </div>
+    <div class="offer-card">
+      <div class="offer-uni">University College London</div>
+      <div class="offer-prog">MSc Entrepreneurship · UCL School of Management</div>
+      <div class="offer-date">August 2024</div>
+      <span class="offer-badge" style="border-color:#7ab86e; color:#7ab86e;">Unconditional Offer</span>
+      <p class="offer-detail">Unconditional offer signed by the Executive Director of Student Services and Registrar, UCL.</p>
+    </div>
+  </div>
+
+  <p class="recognition-footer fade-up">
+    Three offers from <strong>world top-10 universities</strong> confirm my profile meets the most competitive selection bar in postgraduate education. I declined all three for <strong>one reason: funding</strong>. A fully-funded PhD is the only type of position I am targeting for <strong>2027 intake</strong>.
+  </p>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" style="background: var(--cream);">
+  <p class="section-label fade-up">Professional Experience</p>
+  <h2 class="section-title fade-up">Where I've built things<br>that actually ship.</h2>
+
+  <div class="exp-item fade-up">
+    <div>
+      <div class="exp-period">Jul 2023 — Present</div>
+      <div class="exp-org">HSBC</div>
+    </div>
+    <div>
+      <h3 class="exp-title">Manager, Decision Sciences & Strategy</h3>
+      <p class="exp-desc">Building and deploying credit risk models across APAC and MENA retail portfolios — at the intersection of quantitative modelling, ML strategy, and regulatory compliance at Tier-1 institutional scale.</p>
+
+      <div class="exp-sub">
+        <div class="exp-sub-title">Decision Sciences — MENA · Aug 2024 – Present</div>
+        <div class="exp-highlights">
+          <div class="exp-highlight">Redesigned UAE Cards affordability using dual-track FOIR ≤ 40% logic — 15% approval uplift with zero delinquency increase</div>
+          <div class="exp-highlight">Recalibrated UAE Personal Loan scorecards via WOE binning on 2022–2024 data — improved predictive power, reduced model bias</div>
+          <div class="exp-highlight">Validated 44 credit strategy updates for UAE lending — 99.8% production accuracy, zero incidents at peak</div>
+        </div>
+      </div>
+
+      <div class="exp-sub">
+        <div class="exp-sub-title">Decision Sciences — APAC · Jul 2023 – Jul 2024</div>
+        <div class="exp-highlights">
+          <div class="exp-highlight">Optimised FOIR affordability models for Australian home loans (HEM updated to 2023 Q4) — –0.1% approval impact, –0.43% manual referrals</div>
+          <div class="exp-highlight">Strengthened Sri Lanka Cards decisioning via surrogate income logic — 18% approval uplift at FOIR &lt; 40%</div>
+          <div class="exp-highlight">Automated credit policy validation via Python/SQL — 50,000+ test cases per month at 99.8% accuracy across 5 APAC markets</div>
+          <div class="exp-highlight">Built DSS Mapping Extraction Utility processing 500+ variable sheets — 95% accuracy; led SAS-to-Python migration cutting deployment from 4 hours to 45 minutes</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="exp-item fade-up">
+    <div>
+      <div class="exp-period">2021 — 2022</div>
+      <div class="exp-org">Research Internships</div>
+    </div>
+    <div>
+      <h3 class="exp-title">NTU Singapore · IIT Hyderabad · NIT Trichy</h3>
+      <p class="exp-desc">Three research internships building ML models, counterfactual analysis, and bibliometric network mapping across top institutions.</p>
+      <div class="exp-highlights">
+        <div class="exp-highlight">NTU Singapore (Dr. Leong Eng Choon) — Non-linear regression, numerical optimisation, R² model validation in Python</div>
+        <div class="exp-highlight">IIT Hyderabad (Prof. Dr. Ambika) — Counterfactual ML for structural break estimation; R² ≥ 0.80 across XGBoost, ARIMA, Prophet on 8 years of data</div>
+        <div class="exp-highlight">NIT Trichy (Dr. Janarthanan) — Bibliometric mapping of 2,100+ papers using LDA topic modelling and citation network analysis in R</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EDUCATION & AWARDS -->
+<section id="education">
+  <p class="section-label fade-up">Education & Recognition</p>
+  <h2 class="section-title fade-up">Academic background</h2>
+
+  <div class="edu-item fade-up">
+    <div>
+      <div class="edu-inst">National Institute of Technology, Tiruchirappalli</div>
+      <div class="edu-deg">Bachelor of Technology (B.Tech) · 2019–2023</div>
+    </div>
+    <div>
+      <div class="edu-score">8.66 / 10</div>
+      <div class="edu-period">Top 10 Engineering Institutes, India</div>
+    </div>
+  </div>
+
+  <div style="margin-top: 3rem;" class="fade-up">
+    <p class="section-label">Fellowships & Scholarships</p>
+    <div class="awards-grid" style="margin-top:1rem">
+      <div class="award-item">
+        <div class="award-dot"></div>
+        <div>
+          <div class="award-name">NTU India Connect Research Scholar</div>
+          <div class="award-org">Nanyang Technological University, Singapore</div>
+        </div>
+      </div>
+      <div class="award-item">
+        <div class="award-dot"></div>
+        <div>
+          <div class="award-name">Harvard WeCode Scholar</div>
+          <div class="award-org">Harvard University</div>
+        </div>
+      </div>
+      <div class="award-item">
+        <div class="award-dot"></div>
+        <div>
+          <div class="award-name">HPAIR Delegate</div>
+          <div class="award-org">Harvard Project for Asian & International Relations</div>
+        </div>
+      </div>
+      <div class="award-item">
+        <div class="award-dot"></div>
+        <div>
+          <div class="award-name">Top 3 Globally — Stanford Design Challenge</div>
+          <div class="award-org">Stanford University · via WeUnlearn</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <p class="section-label">Get in touch</p>
+  <h2 class="section-title">Open to PhD conversations<br>and research collaborations.</h2>
+  <p class="section-sub">Actively reaching out to potential supervisors for 2027 intake. If your research touches empirical asset pricing, credit markets, or ML in finance — I'd love to talk.</p>
+  <div class="contact-links">
+    <a href="mailto:mohanthivyaa@gmail.com" class="contact-link">✉ Email</a>
+    <a href="https://www.linkedin.com/in/thivyaamohan-nitt/" target="_blank" class="contact-link">LinkedIn</a>
+    <a href="https://medium.com/@ThivyaaMohan_writes" target="_blank" class="contact-link">Medium</a>
+  </div>
+</section>
+
+<footer>
+  <span class="footer-copy">© 2025 Thivyaa Mohan — PhD Portfolio · 2027 Intake</span>
+  <span class="footer-copy">mohanthivyaa@gmail.com</span>
+</footer>
+
+<script>
+const obs = new IntersectionObserver(entries => {
+  entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.08 });
+document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
+</script>
+</body>
+</html>
